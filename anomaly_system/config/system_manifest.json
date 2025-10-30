@@ -1,0 +1,34 @@
+{
+  "system": "Anomaly Packaging System",
+  "version": "1.0.0",
+  "created": "2025-10-30T00:32:21.902863",
+  "integration": [
+    "Perplexity Universal",
+    "Loveable Framework",
+    "Grok XAI"
+  ],
+  "core_concepts": {
+    "parallel_editing": "Все артефакты редактируются одновременно через unified state",
+    "artifact_types": [
+      "components (tsx)",
+      "design_tokens (json)",
+      "documentation (md)",
+      "workflow (xml)",
+      "automation (py/sh)"
+    ],
+    "execution_model": "iterative_parallel_with_feedback"
+  },
+  "artifact_registry": {
+    "design_system": [],
+    "components": [],
+    "pages": [],
+    "documentation": [],
+    "scripts": []
+  },
+  "state": {
+    "current_phase": null,
+    "active_artifacts": [],
+    "dependency_graph": {},
+    "execution_history": []
+  }
+}

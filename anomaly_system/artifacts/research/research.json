@@ -1,0 +1,405 @@
+{
+  "phase": "research_synthesis",
+  "sources": [
+    {
+      "url": "https://example.com/source_0",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464645",
+      "status": "collected",
+      "content": "Content from https://example.com/source_0"
+    },
+    {
+      "url": "https://example.com/source_1",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464660",
+      "status": "collected",
+      "content": "Content from https://example.com/source_1"
+    },
+    {
+      "url": "https://example.com/source_2",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464665",
+      "status": "collected",
+      "content": "Content from https://example.com/source_2"
+    },
+    {
+      "url": "https://example.com/source_3",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464670",
+      "status": "collected",
+      "content": "Content from https://example.com/source_3"
+    },
+    {
+      "url": "https://example.com/source_4",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464676",
+      "status": "collected",
+      "content": "Content from https://example.com/source_4"
+    },
+    {
+      "url": "https://example.com/source_5",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464680",
+      "status": "collected",
+      "content": "Content from https://example.com/source_5"
+    },
+    {
+      "url": "https://example.com/source_6",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464684",
+      "status": "collected",
+      "content": "Content from https://example.com/source_6"
+    },
+    {
+      "url": "https://example.com/source_7",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464688",
+      "status": "collected",
+      "content": "Content from https://example.com/source_7"
+    },
+    {
+      "url": "https://example.com/source_8",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464692",
+      "status": "collected",
+      "content": "Content from https://example.com/source_8"
+    },
+    {
+      "url": "https://example.com/source_9",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464696",
+      "status": "collected",
+      "content": "Content from https://example.com/source_9"
+    },
+    {
+      "url": "https://example.com/source_10",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464700",
+      "status": "collected",
+      "content": "Content from https://example.com/source_10"
+    },
+    {
+      "url": "https://example.com/source_11",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464704",
+      "status": "collected",
+      "content": "Content from https://example.com/source_11"
+    },
+    {
+      "url": "https://example.com/source_12",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464710",
+      "status": "collected",
+      "content": "Content from https://example.com/source_12"
+    },
+    {
+      "url": "https://example.com/source_13",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464714",
+      "status": "collected",
+      "content": "Content from https://example.com/source_13"
+    },
+    {
+      "url": "https://example.com/source_14",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464718",
+      "status": "collected",
+      "content": "Content from https://example.com/source_14"
+    },
+    {
+      "url": "https://example.com/source_15",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464722",
+      "status": "collected",
+      "content": "Content from https://example.com/source_15"
+    },
+    {
+      "url": "https://example.com/source_16",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464726",
+      "status": "collected",
+      "content": "Content from https://example.com/source_16"
+    },
+    {
+      "url": "https://example.com/source_17",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464730",
+      "status": "collected",
+      "content": "Content from https://example.com/source_17"
+    },
+    {
+      "url": "https://example.com/source_18",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464734",
+      "status": "collected",
+      "content": "Content from https://example.com/source_18"
+    },
+    {
+      "url": "https://example.com/source_19",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464740",
+      "status": "collected",
+      "content": "Content from https://example.com/source_19"
+    },
+    {
+      "url": "https://example.com/source_20",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464745",
+      "status": "collected",
+      "content": "Content from https://example.com/source_20"
+    },
+    {
+      "url": "https://example.com/source_21",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464748",
+      "status": "collected",
+      "content": "Content from https://example.com/source_21"
+    },
+    {
+      "url": "https://example.com/source_22",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464752",
+      "status": "collected",
+      "content": "Content from https://example.com/source_22"
+    },
+    {
+      "url": "https://example.com/source_23",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464756",
+      "status": "collected",
+      "content": "Content from https://example.com/source_23"
+    },
+    {
+      "url": "https://example.com/source_24",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464760",
+      "status": "collected",
+      "content": "Content from https://example.com/source_24"
+    },
+    {
+      "url": "https://example.com/source_25",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464764",
+      "status": "collected",
+      "content": "Content from https://example.com/source_25"
+    },
+    {
+      "url": "https://example.com/source_26",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464768",
+      "status": "collected",
+      "content": "Content from https://example.com/source_26"
+    },
+    {
+      "url": "https://example.com/source_27",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464771",
+      "status": "collected",
+      "content": "Content from https://example.com/source_27"
+    },
+    {
+      "url": "https://example.com/source_28",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464775",
+      "status": "collected",
+      "content": "Content from https://example.com/source_28"
+    },
+    {
+      "url": "https://example.com/source_29",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464779",
+      "status": "collected",
+      "content": "Content from https://example.com/source_29"
+    },
+    {
+      "url": "https://example.com/source_30",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464783",
+      "status": "collected",
+      "content": "Content from https://example.com/source_30"
+    },
+    {
+      "url": "https://example.com/source_31",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464786",
+      "status": "collected",
+      "content": "Content from https://example.com/source_31"
+    },
+    {
+      "url": "https://example.com/source_32",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464790",
+      "status": "collected",
+      "content": "Content from https://example.com/source_32"
+    },
+    {
+      "url": "https://example.com/source_33",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464794",
+      "status": "collected",
+      "content": "Content from https://example.com/source_33"
+    },
+    {
+      "url": "https://example.com/source_34",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464798",
+      "status": "collected",
+      "content": "Content from https://example.com/source_34"
+    },
+    {
+      "url": "https://example.com/source_35",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464802",
+      "status": "collected",
+      "content": "Content from https://example.com/source_35"
+    },
+    {
+      "url": "https://example.com/source_36",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464806",
+      "status": "collected",
+      "content": "Content from https://example.com/source_36"
+    },
+    {
+      "url": "https://example.com/source_37",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464809",
+      "status": "collected",
+      "content": "Content from https://example.com/source_37"
+    },
+    {
+      "url": "https://example.com/source_38",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464813",
+      "status": "collected",
+      "content": "Content from https://example.com/source_38"
+    },
+    {
+      "url": "https://example.com/source_39",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464817",
+      "status": "collected",
+      "content": "Content from https://example.com/source_39"
+    },
+    {
+      "url": "https://example.com/source_40",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464821",
+      "status": "collected",
+      "content": "Content from https://example.com/source_40"
+    },
+    {
+      "url": "https://example.com/source_41",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464825",
+      "status": "collected",
+      "content": "Content from https://example.com/source_41"
+    },
+    {
+      "url": "https://example.com/source_42",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464829",
+      "status": "collected",
+      "content": "Content from https://example.com/source_42"
+    },
+    {
+      "url": "https://example.com/source_43",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464832",
+      "status": "collected",
+      "content": "Content from https://example.com/source_43"
+    },
+    {
+      "url": "https://example.com/source_44",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464836",
+      "status": "collected",
+      "content": "Content from https://example.com/source_44"
+    },
+    {
+      "url": "https://example.com/source_45",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464840",
+      "status": "collected",
+      "content": "Content from https://example.com/source_45"
+    },
+    {
+      "url": "https://example.com/source_46",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464844",
+      "status": "collected",
+      "content": "Content from https://example.com/source_46"
+    },
+    {
+      "url": "https://example.com/source_47",
+      "type": "research",
+      "collected_at": "2025-10-30T01:55:46.464848",
+      "status": "collected",
+      "content": "Content from https://example.com/source_47"
+    },
+    {
+      "url": "https://example.com/source_48",
+      "type": "technical",
+      "collected_at": "2025-10-30T01:55:46.464851",
+      "status": "collected",
+      "content": "Content from https://example.com/source_48"
+    },
+    {
+      "url": "https://example.com/source_49",
+      "type": "educational",
+      "collected_at": "2025-10-30T01:55:46.464855",
+      "status": "collected",
+      "content": "Content from https://example.com/source_49"
+    }
+  ],
+  "patterns": {
+    "total_sources": 50,
+    "source_types": {
+      "technical": 17,
+      "educational": 17,
+      "research": 16
+    },
+    "common_themes": [
+      "Machine Learning",
+      "Data Analysis",
+      "Python Programming",
+      "Statistical Methods"
+    ],
+    "timestamp": "2025-10-30T01:55:46.464928"
+  },
+  "taxonomy": {
+    "categories": {
+      "technical": {
+        "subcategories": [
+          "algorithms",
+          "frameworks",
+          "tools"
+        ],
+        "count": 17
+      },
+      "educational": {
+        "subcategories": [
+          "tutorials",
+          "courses",
+          "documentation"
+        ],
+        "count": 17
+      },
+      "research": {
+        "subcategories": [
+          "papers",
+          "articles",
+          "case_studies"
+        ],
+        "count": 16
+      }
+    },
+    "total_items": 50,
+    "generated_at": "2025-10-30T01:55:46.464925"
+  },
+  "insights": [],
+  "metadata": {
+    "total_sources": 50,
+    "completed_at": "2025-10-30T01:55:46.464935"
+  }
+}

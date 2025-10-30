@@ -1,0 +1,48 @@
+{
+  "anomaly_system_delivery": {
+    "version": "1.0.0",
+    "created": "2025-10-30T01:55:48.671785",
+    "packages": {
+      "github_repository": {
+        "type": "github_repository",
+        "path": "/vercel/sandbox/anomaly_system/delivery/github_repo",
+        "files": [
+          "README.md",
+          ".gitignore",
+          "package.json"
+        ]
+      },
+      "docker_container": {
+        "type": "docker_container",
+        "path": "/vercel/sandbox/anomaly_system/delivery/docker",
+        "files": [
+          "Dockerfile",
+          "docker-compose.yml",
+          "nginx.conf"
+        ]
+      },
+      "deployment_bundle": {
+        "type": "deployment_bundle",
+        "path": "/vercel/sandbox/anomaly_system/delivery/deployment_bundle",
+        "platforms": [
+          "vercel",
+          "netlify"
+        ],
+        "files": [
+          "vercel.json",
+          "netlify.toml"
+        ]
+      },
+      "documentation_site": {
+        "type": "documentation_site",
+        "path": "/vercel/sandbox/anomaly_system/delivery/documentation",
+        "files": [
+          "DESIGN_SYSTEM.md",
+          "COMPONENT_API.md",
+          "WORKFLOW.md"
+        ]
+      }
+    },
+    "total_packages": 4
+  }
+}
